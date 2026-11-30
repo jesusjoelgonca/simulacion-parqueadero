@@ -1,0 +1,25 @@
+# Entornos y caché
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+/build/
+/dist/
+.venv/
+venv/
+.env
+
+# Material de trabajo local: no forma parte de la entrega.
+_local/
+docs/build/
+docs/video/
+
+# Nota: resultados/ SÍ se versiona a propósito. Las figuras, los CSV y el
+# libro de Excel son la evidencia de la simulación y permiten revisar el
+# informe sin volver a ejecutar los experimentos.
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

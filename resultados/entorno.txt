@@ -1,0 +1,8 @@
+python=3.12.10
+numpy=2.4.6
+pandas=2.3.3
+scipy=1.17.1
+t_critico_95_df111=1.981567
+replicas=112
+calentamiento=200.0
+semilla_base=20261129

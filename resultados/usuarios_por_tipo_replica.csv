@@ -1,0 +1,1345 @@
+escenario,replica,tipo,etiqueta,llegadas,atendidas,pendientes
+3,1,R,Rápido,82,82,0
+3,1,N,Normal,55,55,0
+3,1,L,Lento,64,64,0
+3,1,ML,Muy lento,73,73,0
+4,1,R,Rápido,82,82,0
+4,1,N,Normal,55,55,0
+4,1,L,Lento,64,64,0
+4,1,ML,Muy lento,73,73,0
+5,1,R,Rápido,82,82,0
+5,1,N,Normal,55,55,0
+5,1,L,Lento,64,64,0
+5,1,ML,Muy lento,73,73,0
+3,2,R,Rápido,52,52,0
+3,2,N,Normal,51,51,0
+3,2,L,Lento,84,84,0
+3,2,ML,Muy lento,66,65,1
+4,2,R,Rápido,52,52,0
+4,2,N,Normal,51,51,0
+4,2,L,Lento,84,84,0
+4,2,ML,Muy lento,66,65,1
+5,2,R,Rápido,52,52,0
+5,2,N,Normal,51,51,0
+5,2,L,Lento,84,84,0
+5,2,ML,Muy lento,66,65,1
+3,3,R,Rápido,65,64,1
+3,3,N,Normal,53,52,1
+3,3,L,Lento,69,68,1
+3,3,ML,Muy lento,68,68,0
+4,3,R,Rápido,65,65,0
+4,3,N,Normal,53,52,1
+4,3,L,Lento,69,68,1
+4,3,ML,Muy lento,68,68,0
+5,3,R,Rápido,65,65,0
+5,3,N,Normal,53,52,1
+5,3,L,Lento,69,68,1
+5,3,ML,Muy lento,68,68,0
+3,4,R,Rápido,80,80,0
+3,4,N,Normal,66,66,0
+3,4,L,Lento,83,83,0
+3,4,ML,Muy lento,65,64,1
+4,4,R,Rápido,80,80,0
+4,4,N,Normal,66,66,0
+4,4,L,Lento,83,83,0
+4,4,ML,Muy lento,65,64,1
+5,4,R,Rápido,80,80,0
+5,4,N,Normal,66,66,0
+5,4,L,Lento,83,83,0
+5,4,ML,Muy lento,65,64,1
+3,5,R,Rápido,45,45,0
+3,5,N,Normal,44,44,0
+3,5,L,Lento,73,73,0
+3,5,ML,Muy lento,57,57,0
+4,5,R,Rápido,45,45,0
+4,5,N,Normal,44,44,0
+4,5,L,Lento,73,73,0
+4,5,ML,Muy lento,57,57,0
+5,5,R,Rápido,45,45,0
+5,5,N,Normal,44,44,0
+5,5,L,Lento,73,73,0
+5,5,ML,Muy lento,57,57,0
+3,6,R,Rápido,68,68,0
+3,6,N,Normal,48,48,0
+3,6,L,Lento,80,80,0
+3,6,ML,Muy lento,67,67,0
+4,6,R,Rápido,68,68,0
+4,6,N,Normal,48,48,0
+4,6,L,Lento,80,80,0
+4,6,ML,Muy lento,67,67,0
+5,6,R,Rápido,68,68,0
+5,6,N,Normal,48,48,0
+5,6,L,Lento,80,80,0
+5,6,ML,Muy lento,67,67,0
+3,7,R,Rápido,59,57,2
+3,7,N,Normal,36,36,0
+3,7,L,Lento,67,66,1
+3,7,ML,Muy lento,62,61,1
+4,7,R,Rápido,59,57,2
+4,7,N,Normal,36,36,0
+4,7,L,Lento,67,66,1
+4,7,ML,Muy lento,62,61,1
+5,7,R,Rápido,59,57,2
+5,7,N,Normal,36,36,0
+5,7,L,Lento,67,66,1
+5,7,ML,Muy lento,62,61,1
+3,8,R,Rápido,68,68,0
+3,8,N,Normal,56,56,0
+3,8,L,Lento,71,70,1
+3,8,ML,Muy lento,73,73,0
+4,8,R,Rápido,68,68,0
+4,8,N,Normal,56,56,0
+4,8,L,Lento,71,70,1
+4,8,ML,Muy lento,73,73,0
+5,8,R,Rápido,68,68,0
+5,8,N,Normal,56,56,0
+5,8,L,Lento,71,70,1
+5,8,ML,Muy lento,73,73,0
+3,9,R,Rápido,55,55,0
+3,9,N,Normal,40,40,0
+3,9,L,Lento,77,77,0
+3,9,ML,Muy lento,76,75,1
+4,9,R,Rápido,55,55,0
+4,9,N,Normal,40,40,0
+4,9,L,Lento,77,77,0
+4,9,ML,Muy lento,76,75,1
+5,9,R,Rápido,55,55,0
+5,9,N,Normal,40,40,0
+5,9,L,Lento,77,77,0
+5,9,ML,Muy lento,76,75,1
+3,10,R,Rápido,74,74,0
+3,10,N,Normal,71,71,0
+3,10,L,Lento,70,70,0
+3,10,ML,Muy lento,83,82,1
+4,10,R,Rápido,74,74,0
+4,10,N,Normal,71,71,0
+4,10,L,Lento,70,70,0
+4,10,ML,Muy lento,83,82,1
+5,10,R,Rápido,74,74,0
+5,10,N,Normal,71,71,0
+5,10,L,Lento,70,70,0
+5,10,ML,Muy lento,83,82,1
+3,11,R,Rápido,66,66,0
+3,11,N,Normal,61,60,1
+3,11,L,Lento,81,81,0
+3,11,ML,Muy lento,77,77,0
+4,11,R,Rápido,66,66,0
+4,11,N,Normal,61,60,1
+4,11,L,Lento,81,81,0
+4,11,ML,Muy lento,77,77,0
+5,11,R,Rápido,66,66,0
+5,11,N,Normal,61,60,1
+5,11,L,Lento,81,81,0
+5,11,ML,Muy lento,77,77,0
+3,12,R,Rápido,75,75,0
+3,12,N,Normal,46,46,0
+3,12,L,Lento,81,81,0
+3,12,ML,Muy lento,72,72,0
+4,12,R,Rápido,75,75,0
+4,12,N,Normal,46,46,0
+4,12,L,Lento,81,81,0
+4,12,ML,Muy lento,72,72,0
+5,12,R,Rápido,75,75,0
+5,12,N,Normal,46,46,0
+5,12,L,Lento,81,81,0
+5,12,ML,Muy lento,72,72,0
+3,13,R,Rápido,74,73,1
+3,13,N,Normal,57,56,1
+3,13,L,Lento,62,61,1
+3,13,ML,Muy lento,67,67,0
+4,13,R,Rápido,74,74,0
+4,13,N,Normal,57,56,1
+4,13,L,Lento,62,61,1
+4,13,ML,Muy lento,67,67,0
+5,13,R,Rápido,74,73,1
+5,13,N,Normal,57,56,1
+5,13,L,Lento,62,61,1
+5,13,ML,Muy lento,67,67,0
+3,14,R,Rápido,60,60,0
+3,14,N,Normal,43,43,0
+3,14,L,Lento,64,64,0
+3,14,ML,Muy lento,79,79,0
+4,14,R,Rápido,60,60,0
+4,14,N,Normal,43,43,0
+4,14,L,Lento,64,64,0
+4,14,ML,Muy lento,79,79,0
+5,14,R,Rápido,60,60,0
+5,14,N,Normal,43,43,0
+5,14,L,Lento,64,64,0
+5,14,ML,Muy lento,79,79,0
+3,15,R,Rápido,69,69,0
+3,15,N,Normal,50,50,0
+3,15,L,Lento,76,76,0
+3,15,ML,Muy lento,73,72,1
+4,15,R,Rápido,69,69,0
+4,15,N,Normal,50,50,0
+4,15,L,Lento,76,76,0
+4,15,ML,Muy lento,73,72,1
+5,15,R,Rápido,69,69,0
+5,15,N,Normal,50,50,0
+5,15,L,Lento,76,76,0
+5,15,ML,Muy lento,73,72,1
+3,16,R,Rápido,63,63,0
+3,16,N,Normal,46,46,0
+3,16,L,Lento,49,49,0
+3,16,ML,Muy lento,71,70,1
+4,16,R,Rápido,63,63,0
+4,16,N,Normal,46,46,0
+4,16,L,Lento,49,49,0
+4,16,ML,Muy lento,71,70,1
+5,16,R,Rápido,63,63,0
+5,16,N,Normal,46,46,0
+5,16,L,Lento,49,49,0
+5,16,ML,Muy lento,71,71,0
+3,17,R,Rápido,69,68,1
+3,17,N,Normal,52,52,0
+3,17,L,Lento,68,68,0
+3,17,ML,Muy lento,73,73,0
+4,17,R,Rápido,69,68,1
+4,17,N,Normal,52,52,0
+4,17,L,Lento,68,68,0
+4,17,ML,Muy lento,73,73,0
+5,17,R,Rápido,69,68,1
+5,17,N,Normal,52,52,0
+5,17,L,Lento,68,68,0
+5,17,ML,Muy lento,73,73,0
+3,18,R,Rápido,73,72,1
+3,18,N,Normal,51,51,0
+3,18,L,Lento,75,74,1
+3,18,ML,Muy lento,71,68,3
+4,18,R,Rápido,73,72,1
+4,18,N,Normal,51,51,0
+4,18,L,Lento,75,74,1
+4,18,ML,Muy lento,71,71,0
+5,18,R,Rápido,73,72,1
+5,18,N,Normal,51,51,0
+5,18,L,Lento,75,75,0
+5,18,ML,Muy lento,71,70,1
+3,19,R,Rápido,81,81,0
+3,19,N,Normal,61,61,0
+3,19,L,Lento,72,72,0
+3,19,ML,Muy lento,69,69,0
+4,19,R,Rápido,81,81,0
+4,19,N,Normal,61,61,0
+4,19,L,Lento,72,72,0
+4,19,ML,Muy lento,69,69,0
+5,19,R,Rápido,81,81,0
+5,19,N,Normal,61,61,0
+5,19,L,Lento,72,72,0
+5,19,ML,Muy lento,69,69,0
+3,20,R,Rápido,47,47,0
+3,20,N,Normal,53,53,0
+3,20,L,Lento,63,63,0
+3,20,ML,Muy lento,60,60,0
+4,20,R,Rápido,47,47,0
+4,20,N,Normal,53,53,0
+4,20,L,Lento,63,63,0
+4,20,ML,Muy lento,60,60,0
+5,20,R,Rápido,47,47,0
+5,20,N,Normal,53,53,0
+5,20,L,Lento,63,63,0
+5,20,ML,Muy lento,60,60,0
+3,21,R,Rápido,61,61,0
+3,21,N,Normal,46,46,0
+3,21,L,Lento,67,67,0
+3,21,ML,Muy lento,93,93,0
+4,21,R,Rápido,61,61,0
+4,21,N,Normal,46,46,0
+4,21,L,Lento,67,67,0
+4,21,ML,Muy lento,93,93,0
+5,21,R,Rápido,61,61,0
+5,21,N,Normal,46,46,0
+5,21,L,Lento,67,67,0
+5,21,ML,Muy lento,93,93,0
+3,22,R,Rápido,50,50,0
+3,22,N,Normal,51,51,0
+3,22,L,Lento,62,62,0
+3,22,ML,Muy lento,67,67,0
+4,22,R,Rápido,50,50,0
+4,22,N,Normal,51,51,0
+4,22,L,Lento,62,62,0
+4,22,ML,Muy lento,67,67,0
+5,22,R,Rápido,50,50,0
+5,22,N,Normal,51,51,0
+5,22,L,Lento,62,62,0
+5,22,ML,Muy lento,67,67,0
+3,23,R,Rápido,59,59,0
+3,23,N,Normal,62,62,0
+3,23,L,Lento,66,65,1
+3,23,ML,Muy lento,75,75,0
+4,23,R,Rápido,59,59,0
+4,23,N,Normal,62,62,0
+4,23,L,Lento,66,65,1
+4,23,ML,Muy lento,75,75,0
+5,23,R,Rápido,59,59,0
+5,23,N,Normal,62,62,0
+5,23,L,Lento,66,65,1
+5,23,ML,Muy lento,75,75,0
+3,24,R,Rápido,65,65,0
+3,24,N,Normal,48,48,0
+3,24,L,Lento,61,61,0
+3,24,ML,Muy lento,84,84,0
+4,24,R,Rápido,65,65,0
+4,24,N,Normal,48,48,0
+4,24,L,Lento,61,61,0
+4,24,ML,Muy lento,84,84,0
+5,24,R,Rápido,65,65,0
+5,24,N,Normal,48,48,0
+5,24,L,Lento,61,61,0
+5,24,ML,Muy lento,84,84,0
+3,25,R,Rápido,61,61,0
+3,25,N,Normal,36,36,0
+3,25,L,Lento,54,54,0
+3,25,ML,Muy lento,71,71,0
+4,25,R,Rápido,61,61,0
+4,25,N,Normal,36,36,0
+4,25,L,Lento,54,54,0
+4,25,ML,Muy lento,71,71,0
+5,25,R,Rápido,61,61,0
+5,25,N,Normal,36,36,0
+5,25,L,Lento,54,54,0
+5,25,ML,Muy lento,71,71,0
+3,26,R,Rápido,69,69,0
+3,26,N,Normal,55,55,0
+3,26,L,Lento,76,76,0
+3,26,ML,Muy lento,71,70,1
+4,26,R,Rápido,69,69,0
+4,26,N,Normal,55,55,0
+4,26,L,Lento,76,76,0
+4,26,ML,Muy lento,71,70,1
+5,26,R,Rápido,69,69,0
+5,26,N,Normal,55,55,0
+5,26,L,Lento,76,76,0
+5,26,ML,Muy lento,71,70,1
+3,27,R,Rápido,72,71,1
+3,27,N,Normal,55,55,0
+3,27,L,Lento,69,68,1
+3,27,ML,Muy lento,71,71,0
+4,27,R,Rápido,72,71,1
+4,27,N,Normal,55,55,0
+4,27,L,Lento,69,68,1
+4,27,ML,Muy lento,71,71,0
+5,27,R,Rápido,72,71,1
+5,27,N,Normal,55,55,0
+5,27,L,Lento,69,68,1
+5,27,ML,Muy lento,71,71,0
+3,28,R,Rápido,53,53,0
+3,28,N,Normal,43,43,0
+3,28,L,Lento,76,76,0
+3,28,ML,Muy lento,63,63,0
+4,28,R,Rápido,53,53,0
+4,28,N,Normal,43,43,0
+4,28,L,Lento,76,76,0
+4,28,ML,Muy lento,63,63,0
+5,28,R,Rápido,53,53,0
+5,28,N,Normal,43,43,0
+5,28,L,Lento,76,76,0
+5,28,ML,Muy lento,63,63,0
+3,29,R,Rápido,70,70,0
+3,29,N,Normal,53,53,0
+3,29,L,Lento,76,76,0
+3,29,ML,Muy lento,74,74,0
+4,29,R,Rápido,70,70,0
+4,29,N,Normal,53,53,0
+4,29,L,Lento,76,76,0
+4,29,ML,Muy lento,74,74,0
+5,29,R,Rápido,70,70,0
+5,29,N,Normal,53,53,0
+5,29,L,Lento,76,76,0
+5,29,ML,Muy lento,74,74,0
+3,30,R,Rápido,58,58,0
+3,30,N,Normal,51,50,1
+3,30,L,Lento,77,77,0
+3,30,ML,Muy lento,75,71,4
+4,30,R,Rápido,58,58,0
+4,30,N,Normal,51,51,0
+4,30,L,Lento,77,77,0
+4,30,ML,Muy lento,75,73,2
+5,30,R,Rápido,58,58,0
+5,30,N,Normal,51,51,0
+5,30,L,Lento,77,77,0
+5,30,ML,Muy lento,75,73,2
+3,31,R,Rápido,72,72,0
+3,31,N,Normal,62,62,0
+3,31,L,Lento,75,75,0
+3,31,ML,Muy lento,73,73,0
+4,31,R,Rápido,72,72,0
+4,31,N,Normal,62,62,0
+4,31,L,Lento,75,75,0
+4,31,ML,Muy lento,73,73,0
+5,31,R,Rápido,72,72,0
+5,31,N,Normal,62,62,0
+5,31,L,Lento,75,75,0
+5,31,ML,Muy lento,73,73,0
+3,32,R,Rápido,68,67,1
+3,32,N,Normal,44,43,1
+3,32,L,Lento,64,63,1
+3,32,ML,Muy lento,76,75,1
+4,32,R,Rápido,68,68,0
+4,32,N,Normal,44,43,1
+4,32,L,Lento,64,63,1
+4,32,ML,Muy lento,76,76,0
+5,32,R,Rápido,68,68,0
+5,32,N,Normal,44,43,1
+5,32,L,Lento,64,63,1
+5,32,ML,Muy lento,76,76,0
+3,33,R,Rápido,46,46,0
+3,33,N,Normal,51,51,0
+3,33,L,Lento,57,57,0
+3,33,ML,Muy lento,68,68,0
+4,33,R,Rápido,46,46,0
+4,33,N,Normal,51,51,0
+4,33,L,Lento,57,57,0
+4,33,ML,Muy lento,68,68,0
+5,33,R,Rápido,46,46,0
+5,33,N,Normal,51,51,0
+5,33,L,Lento,57,57,0
+5,33,ML,Muy lento,68,68,0
+3,34,R,Rápido,65,64,1
+3,34,N,Normal,69,67,2
+3,34,L,Lento,79,77,2
+3,34,ML,Muy lento,64,64,0
+4,34,R,Rápido,65,65,0
+4,34,N,Normal,69,69,0
+4,34,L,Lento,79,77,2
+4,34,ML,Muy lento,64,64,0
+5,34,R,Rápido,65,65,0
+5,34,N,Normal,69,69,0
+5,34,L,Lento,79,78,1
+5,34,ML,Muy lento,64,64,0
+3,35,R,Rápido,84,84,0
+3,35,N,Normal,44,44,0
+3,35,L,Lento,65,65,0
+3,35,ML,Muy lento,81,79,2
+4,35,R,Rápido,84,84,0
+4,35,N,Normal,44,44,0
+4,35,L,Lento,65,65,0
+4,35,ML,Muy lento,81,79,2
+5,35,R,Rápido,84,84,0
+5,35,N,Normal,44,44,0
+5,35,L,Lento,65,65,0
+5,35,ML,Muy lento,81,79,2
+3,36,R,Rápido,72,72,0
+3,36,N,Normal,64,63,1
+3,36,L,Lento,73,72,1
+3,36,ML,Muy lento,73,71,2
+4,36,R,Rápido,72,72,0
+4,36,N,Normal,64,64,0
+4,36,L,Lento,73,73,0
+4,36,ML,Muy lento,73,72,1
+5,36,R,Rápido,72,72,0
+5,36,N,Normal,64,64,0
+5,36,L,Lento,73,73,0
+5,36,ML,Muy lento,73,72,1
+3,37,R,Rápido,62,61,1
+3,37,N,Normal,44,44,0
+3,37,L,Lento,69,68,1
+3,37,ML,Muy lento,83,80,3
+4,37,R,Rápido,62,61,1
+4,37,N,Normal,44,44,0
+4,37,L,Lento,69,68,1
+4,37,ML,Muy lento,83,80,3
+5,37,R,Rápido,62,61,1
+5,37,N,Normal,44,44,0
+5,37,L,Lento,69,68,1
+5,37,ML,Muy lento,83,80,3
+3,38,R,Rápido,67,67,0
+3,38,N,Normal,48,48,0
+3,38,L,Lento,91,89,2
+3,38,ML,Muy lento,54,53,1
+4,38,R,Rápido,67,67,0
+4,38,N,Normal,48,48,0
+4,38,L,Lento,91,91,0
+4,38,ML,Muy lento,54,53,1
+5,38,R,Rápido,67,67,0
+5,38,N,Normal,48,48,0
+5,38,L,Lento,91,91,0
+5,38,ML,Muy lento,54,53,1
+3,39,R,Rápido,74,73,1
+3,39,N,Normal,56,53,3
+3,39,L,Lento,69,67,2
+3,39,ML,Muy lento,83,83,0
+4,39,R,Rápido,74,73,1
+4,39,N,Normal,56,56,0
+4,39,L,Lento,69,69,0
+4,39,ML,Muy lento,83,83,0
+5,39,R,Rápido,74,73,1
+5,39,N,Normal,56,55,1
+5,39,L,Lento,69,69,0
+5,39,ML,Muy lento,83,83,0
+3,40,R,Rápido,75,75,0
+3,40,N,Normal,57,57,0
+3,40,L,Lento,62,62,0
+3,40,ML,Muy lento,82,82,0
+4,40,R,Rápido,75,75,0
+4,40,N,Normal,57,57,0
+4,40,L,Lento,62,62,0
+4,40,ML,Muy lento,82,82,0
+5,40,R,Rápido,75,75,0
+5,40,N,Normal,57,57,0
+5,40,L,Lento,62,62,0
+5,40,ML,Muy lento,82,82,0
+3,41,R,Rápido,60,60,0
+3,41,N,Normal,47,47,0
+3,41,L,Lento,62,62,0
+3,41,ML,Muy lento,79,78,1
+4,41,R,Rápido,60,60,0
+4,41,N,Normal,47,47,0
+4,41,L,Lento,62,62,0
+4,41,ML,Muy lento,79,78,1
+5,41,R,Rápido,60,60,0
+5,41,N,Normal,47,47,0
+5,41,L,Lento,62,62,0
+5,41,ML,Muy lento,79,78,1
+3,42,R,Rápido,63,63,0
+3,42,N,Normal,53,52,1
+3,42,L,Lento,72,72,0
+3,42,ML,Muy lento,81,81,0
+4,42,R,Rápido,63,63,0
+4,42,N,Normal,53,53,0
+4,42,L,Lento,72,72,0
+4,42,ML,Muy lento,81,81,0
+5,42,R,Rápido,63,63,0
+5,42,N,Normal,53,53,0
+5,42,L,Lento,72,72,0
+5,42,ML,Muy lento,81,81,0
+3,43,R,Rápido,59,59,0
+3,43,N,Normal,66,66,0
+3,43,L,Lento,92,92,0
+3,43,ML,Muy lento,69,69,0
+4,43,R,Rápido,59,59,0
+4,43,N,Normal,66,66,0
+4,43,L,Lento,92,92,0
+4,43,ML,Muy lento,69,69,0
+5,43,R,Rápido,59,59,0
+5,43,N,Normal,66,66,0
+5,43,L,Lento,92,92,0
+5,43,ML,Muy lento,69,69,0
+3,44,R,Rápido,62,62,0
+3,44,N,Normal,54,54,0
+3,44,L,Lento,69,69,0
+3,44,ML,Muy lento,70,70,0
+4,44,R,Rápido,62,62,0
+4,44,N,Normal,54,54,0
+4,44,L,Lento,69,69,0
+4,44,ML,Muy lento,70,70,0
+5,44,R,Rápido,62,62,0
+5,44,N,Normal,54,54,0
+5,44,L,Lento,69,69,0
+5,44,ML,Muy lento,70,70,0
+3,45,R,Rápido,58,58,0
+3,45,N,Normal,64,64,0
+3,45,L,Lento,66,66,0
+3,45,ML,Muy lento,67,67,0
+4,45,R,Rápido,58,58,0
+4,45,N,Normal,64,64,0
+4,45,L,Lento,66,66,0
+4,45,ML,Muy lento,67,67,0
+5,45,R,Rápido,58,58,0
+5,45,N,Normal,64,64,0
+5,45,L,Lento,66,66,0
+5,45,ML,Muy lento,67,67,0
+3,46,R,Rápido,67,67,0
+3,46,N,Normal,63,63,0
+3,46,L,Lento,69,69,0
+3,46,ML,Muy lento,76,75,1
+4,46,R,Rápido,67,67,0
+4,46,N,Normal,63,63,0
+4,46,L,Lento,69,69,0
+4,46,ML,Muy lento,76,75,1
+5,46,R,Rápido,67,67,0
+5,46,N,Normal,63,63,0
+5,46,L,Lento,69,69,0
+5,46,ML,Muy lento,76,75,1
+3,47,R,Rápido,71,71,0
+3,47,N,Normal,64,64,0
+3,47,L,Lento,83,83,0
+3,47,ML,Muy lento,60,60,0
+4,47,R,Rápido,71,71,0
+4,47,N,Normal,64,64,0
+4,47,L,Lento,83,83,0
+4,47,ML,Muy lento,60,60,0
+5,47,R,Rápido,71,71,0
+5,47,N,Normal,64,64,0
+5,47,L,Lento,83,83,0
+5,47,ML,Muy lento,60,60,0
+3,48,R,Rápido,64,64,0
+3,48,N,Normal,57,57,0
+3,48,L,Lento,84,84,0
+3,48,ML,Muy lento,80,80,0
+4,48,R,Rápido,64,64,0
+4,48,N,Normal,57,57,0
+4,48,L,Lento,84,84,0
+4,48,ML,Muy lento,80,80,0
+5,48,R,Rápido,64,64,0
+5,48,N,Normal,57,57,0
+5,48,L,Lento,84,84,0
+5,48,ML,Muy lento,80,80,0
+3,49,R,Rápido,61,61,0
+3,49,N,Normal,61,61,0
+3,49,L,Lento,79,79,0
+3,49,ML,Muy lento,73,73,0
+4,49,R,Rápido,61,61,0
+4,49,N,Normal,61,61,0
+4,49,L,Lento,79,79,0
+4,49,ML,Muy lento,73,73,0
+5,49,R,Rápido,61,61,0
+5,49,N,Normal,61,61,0
+5,49,L,Lento,79,79,0
+5,49,ML,Muy lento,73,73,0
+3,50,R,Rápido,60,60,0
+3,50,N,Normal,47,46,1
+3,50,L,Lento,69,69,0
+3,50,ML,Muy lento,68,68,0
+4,50,R,Rápido,60,60,0
+4,50,N,Normal,47,46,1
+4,50,L,Lento,69,69,0
+4,50,ML,Muy lento,68,68,0
+5,50,R,Rápido,60,60,0
+5,50,N,Normal,47,46,1
+5,50,L,Lento,69,69,0
+5,50,ML,Muy lento,68,68,0
+3,51,R,Rápido,60,60,0
+3,51,N,Normal,58,58,0
+3,51,L,Lento,72,72,0
+3,51,ML,Muy lento,74,74,0
+4,51,R,Rápido,60,60,0
+4,51,N,Normal,58,58,0
+4,51,L,Lento,72,72,0
+4,51,ML,Muy lento,74,74,0
+5,51,R,Rápido,60,60,0
+5,51,N,Normal,58,58,0
+5,51,L,Lento,72,72,0
+5,51,ML,Muy lento,74,74,0
+3,52,R,Rápido,79,79,0
+3,52,N,Normal,55,55,0
+3,52,L,Lento,65,65,0
+3,52,ML,Muy lento,67,67,0
+4,52,R,Rápido,79,79,0
+4,52,N,Normal,55,55,0
+4,52,L,Lento,65,65,0
+4,52,ML,Muy lento,67,67,0
+5,52,R,Rápido,79,79,0
+5,52,N,Normal,55,55,0
+5,52,L,Lento,65,65,0
+5,52,ML,Muy lento,67,67,0
+3,53,R,Rápido,73,73,0
+3,53,N,Normal,52,52,0
+3,53,L,Lento,61,61,0
+3,53,ML,Muy lento,74,74,0
+4,53,R,Rápido,73,73,0
+4,53,N,Normal,52,52,0
+4,53,L,Lento,61,61,0
+4,53,ML,Muy lento,74,74,0
+5,53,R,Rápido,73,73,0
+5,53,N,Normal,52,52,0
+5,53,L,Lento,61,61,0
+5,53,ML,Muy lento,74,74,0
+3,54,R,Rápido,72,72,0
+3,54,N,Normal,43,42,1
+3,54,L,Lento,83,83,0
+3,54,ML,Muy lento,64,61,3
+4,54,R,Rápido,72,72,0
+4,54,N,Normal,43,42,1
+4,54,L,Lento,83,83,0
+4,54,ML,Muy lento,64,61,3
+5,54,R,Rápido,72,72,0
+5,54,N,Normal,43,42,1
+5,54,L,Lento,83,83,0
+5,54,ML,Muy lento,64,62,2
+3,55,R,Rápido,67,67,0
+3,55,N,Normal,61,61,0
+3,55,L,Lento,82,81,1
+3,55,ML,Muy lento,66,66,0
+4,55,R,Rápido,67,67,0
+4,55,N,Normal,61,61,0
+4,55,L,Lento,82,81,1
+4,55,ML,Muy lento,66,66,0
+5,55,R,Rápido,67,67,0
+5,55,N,Normal,61,61,0
+5,55,L,Lento,82,81,1
+5,55,ML,Muy lento,66,66,0
+3,56,R,Rápido,54,54,0
+3,56,N,Normal,42,42,0
+3,56,L,Lento,70,70,0
+3,56,ML,Muy lento,66,65,1
+4,56,R,Rápido,54,54,0
+4,56,N,Normal,42,42,0
+4,56,L,Lento,70,70,0
+4,56,ML,Muy lento,66,65,1
+5,56,R,Rápido,54,54,0
+5,56,N,Normal,42,42,0
+5,56,L,Lento,70,70,0
+5,56,ML,Muy lento,66,65,1
+3,57,R,Rápido,66,66,0
+3,57,N,Normal,51,51,0
+3,57,L,Lento,68,67,1
+3,57,ML,Muy lento,79,78,1
+4,57,R,Rápido,66,66,0
+4,57,N,Normal,51,51,0
+4,57,L,Lento,68,67,1
+4,57,ML,Muy lento,79,78,1
+5,57,R,Rápido,66,66,0
+5,57,N,Normal,51,51,0
+5,57,L,Lento,68,67,1
+5,57,ML,Muy lento,79,78,1
+3,58,R,Rápido,67,67,0
+3,58,N,Normal,55,54,1
+3,58,L,Lento,80,80,0
+3,58,ML,Muy lento,75,75,0
+4,58,R,Rápido,67,67,0
+4,58,N,Normal,55,54,1
+4,58,L,Lento,80,80,0
+4,58,ML,Muy lento,75,75,0
+5,58,R,Rápido,67,67,0
+5,58,N,Normal,55,54,1
+5,58,L,Lento,80,80,0
+5,58,ML,Muy lento,75,75,0
+3,59,R,Rápido,84,84,0
+3,59,N,Normal,55,55,0
+3,59,L,Lento,78,78,0
+3,59,ML,Muy lento,73,73,0
+4,59,R,Rápido,84,84,0
+4,59,N,Normal,55,55,0
+4,59,L,Lento,78,78,0
+4,59,ML,Muy lento,73,73,0
+5,59,R,Rápido,84,84,0
+5,59,N,Normal,55,55,0
+5,59,L,Lento,78,78,0
+5,59,ML,Muy lento,73,73,0
+3,60,R,Rápido,62,62,0
+3,60,N,Normal,56,56,0
+3,60,L,Lento,75,75,0
+3,60,ML,Muy lento,78,77,1
+4,60,R,Rápido,62,62,0
+4,60,N,Normal,56,56,0
+4,60,L,Lento,75,75,0
+4,60,ML,Muy lento,78,77,1
+5,60,R,Rápido,62,62,0
+5,60,N,Normal,56,56,0
+5,60,L,Lento,75,75,0
+5,60,ML,Muy lento,78,77,1
+3,61,R,Rápido,68,68,0
+3,61,N,Normal,54,53,1
+3,61,L,Lento,85,85,0
+3,61,ML,Muy lento,60,59,1
+4,61,R,Rápido,68,68,0
+4,61,N,Normal,54,53,1
+4,61,L,Lento,85,85,0
+4,61,ML,Muy lento,60,59,1
+5,61,R,Rápido,68,68,0
+5,61,N,Normal,54,53,1
+5,61,L,Lento,85,85,0
+5,61,ML,Muy lento,60,59,1
+3,62,R,Rápido,62,62,0
+3,62,N,Normal,51,51,0
+3,62,L,Lento,64,64,0
+3,62,ML,Muy lento,84,83,1
+4,62,R,Rápido,62,62,0
+4,62,N,Normal,51,51,0
+4,62,L,Lento,64,64,0
+4,62,ML,Muy lento,84,83,1
+5,62,R,Rápido,62,62,0
+5,62,N,Normal,51,51,0
+5,62,L,Lento,64,64,0
+5,62,ML,Muy lento,84,83,1
+3,63,R,Rápido,68,68,0
+3,63,N,Normal,58,57,1
+3,63,L,Lento,70,70,0
+3,63,ML,Muy lento,72,71,1
+4,63,R,Rápido,68,68,0
+4,63,N,Normal,58,58,0
+4,63,L,Lento,70,69,1
+4,63,ML,Muy lento,72,71,1
+5,63,R,Rápido,68,68,0
+5,63,N,Normal,58,57,1
+5,63,L,Lento,70,70,0
+5,63,ML,Muy lento,72,71,1
+3,64,R,Rápido,72,71,1
+3,64,N,Normal,47,46,1
+3,64,L,Lento,70,70,0
+3,64,ML,Muy lento,61,60,1
+4,64,R,Rápido,72,71,1
+4,64,N,Normal,47,47,0
+4,64,L,Lento,70,70,0
+4,64,ML,Muy lento,61,60,1
+5,64,R,Rápido,72,72,0
+5,64,N,Normal,47,47,0
+5,64,L,Lento,70,70,0
+5,64,ML,Muy lento,61,60,1
+3,65,R,Rápido,62,62,0
+3,65,N,Normal,50,49,1
+3,65,L,Lento,66,66,0
+3,65,ML,Muy lento,72,72,0
+4,65,R,Rápido,62,62,0
+4,65,N,Normal,50,49,1
+4,65,L,Lento,66,66,0
+4,65,ML,Muy lento,72,72,0
+5,65,R,Rápido,62,62,0
+5,65,N,Normal,50,49,1
+5,65,L,Lento,66,66,0
+5,65,ML,Muy lento,72,72,0
+3,66,R,Rápido,74,74,0
+3,66,N,Normal,55,55,0
+3,66,L,Lento,73,73,0
+3,66,ML,Muy lento,62,62,0
+4,66,R,Rápido,74,74,0
+4,66,N,Normal,55,55,0
+4,66,L,Lento,73,73,0
+4,66,ML,Muy lento,62,62,0
+5,66,R,Rápido,74,74,0
+5,66,N,Normal,55,55,0
+5,66,L,Lento,73,73,0
+5,66,ML,Muy lento,62,62,0
+3,67,R,Rápido,59,59,0
+3,67,N,Normal,58,58,0
+3,67,L,Lento,82,81,1
+3,67,ML,Muy lento,85,85,0
+4,67,R,Rápido,59,59,0
+4,67,N,Normal,58,58,0
+4,67,L,Lento,82,81,1
+4,67,ML,Muy lento,85,85,0
+5,67,R,Rápido,59,59,0
+5,67,N,Normal,58,58,0
+5,67,L,Lento,82,81,1
+5,67,ML,Muy lento,85,85,0
+3,68,R,Rápido,67,67,0
+3,68,N,Normal,66,66,0
+3,68,L,Lento,62,61,1
+3,68,ML,Muy lento,85,84,1
+4,68,R,Rápido,67,67,0
+4,68,N,Normal,66,66,0
+4,68,L,Lento,62,61,1
+4,68,ML,Muy lento,85,84,1
+5,68,R,Rápido,67,67,0
+5,68,N,Normal,66,66,0
+5,68,L,Lento,62,61,1
+5,68,ML,Muy lento,85,84,1
+3,69,R,Rápido,77,77,0
+3,69,N,Normal,58,58,0
+3,69,L,Lento,59,59,0
+3,69,ML,Muy lento,74,74,0
+4,69,R,Rápido,77,77,0
+4,69,N,Normal,58,58,0
+4,69,L,Lento,59,59,0
+4,69,ML,Muy lento,74,74,0
+5,69,R,Rápido,77,77,0
+5,69,N,Normal,58,58,0
+5,69,L,Lento,59,59,0
+5,69,ML,Muy lento,74,74,0
+3,70,R,Rápido,61,61,0
+3,70,N,Normal,50,50,0
+3,70,L,Lento,61,59,2
+3,70,ML,Muy lento,71,71,0
+4,70,R,Rápido,61,61,0
+4,70,N,Normal,50,50,0
+4,70,L,Lento,61,59,2
+4,70,ML,Muy lento,71,71,0
+5,70,R,Rápido,61,61,0
+5,70,N,Normal,50,50,0
+5,70,L,Lento,61,59,2
+5,70,ML,Muy lento,71,71,0
+3,71,R,Rápido,62,62,0
+3,71,N,Normal,65,65,0
+3,71,L,Lento,94,94,0
+3,71,ML,Muy lento,70,69,1
+4,71,R,Rápido,62,62,0
+4,71,N,Normal,65,65,0
+4,71,L,Lento,94,94,0
+4,71,ML,Muy lento,70,69,1
+5,71,R,Rápido,62,62,0
+5,71,N,Normal,65,65,0
+5,71,L,Lento,94,94,0
+5,71,ML,Muy lento,70,69,1
+3,72,R,Rápido,60,60,0
+3,72,N,Normal,55,55,0
+3,72,L,Lento,66,66,0
+3,72,ML,Muy lento,97,97,0
+4,72,R,Rápido,60,60,0
+4,72,N,Normal,55,55,0
+4,72,L,Lento,66,66,0
+4,72,ML,Muy lento,97,97,0
+5,72,R,Rápido,60,60,0
+5,72,N,Normal,55,55,0
+5,72,L,Lento,66,66,0
+5,72,ML,Muy lento,97,97,0
+3,73,R,Rápido,68,68,0
+3,73,N,Normal,69,69,0
+3,73,L,Lento,73,73,0
+3,73,ML,Muy lento,67,67,0
+4,73,R,Rápido,68,68,0
+4,73,N,Normal,69,69,0
+4,73,L,Lento,73,73,0
+4,73,ML,Muy lento,67,67,0
+5,73,R,Rápido,68,68,0
+5,73,N,Normal,69,69,0
+5,73,L,Lento,73,73,0
+5,73,ML,Muy lento,67,67,0
+3,74,R,Rápido,73,73,0
+3,74,N,Normal,59,59,0
+3,74,L,Lento,83,82,1
+3,74,ML,Muy lento,74,73,1
+4,74,R,Rápido,73,73,0
+4,74,N,Normal,59,59,0
+4,74,L,Lento,83,83,0
+4,74,ML,Muy lento,74,73,1
+5,74,R,Rápido,73,73,0
+5,74,N,Normal,59,59,0
+5,74,L,Lento,83,83,0
+5,74,ML,Muy lento,74,73,1
+3,75,R,Rápido,71,71,0
+3,75,N,Normal,64,64,0
+3,75,L,Lento,58,58,0
+3,75,ML,Muy lento,85,84,1
+4,75,R,Rápido,71,71,0
+4,75,N,Normal,64,64,0
+4,75,L,Lento,58,58,0
+4,75,ML,Muy lento,85,84,1
+5,75,R,Rápido,71,71,0
+5,75,N,Normal,64,64,0
+5,75,L,Lento,58,58,0
+5,75,ML,Muy lento,85,84,1
+3,76,R,Rápido,88,88,0
+3,76,N,Normal,63,63,0
+3,76,L,Lento,66,66,0
+3,76,ML,Muy lento,85,84,1
+4,76,R,Rápido,88,88,0
+4,76,N,Normal,63,63,0
+4,76,L,Lento,66,66,0
+4,76,ML,Muy lento,85,84,1
+5,76,R,Rápido,88,88,0
+5,76,N,Normal,63,63,0
+5,76,L,Lento,66,66,0
+5,76,ML,Muy lento,85,84,1
+3,77,R,Rápido,63,63,0
+3,77,N,Normal,72,72,0
+3,77,L,Lento,85,85,0
+3,77,ML,Muy lento,64,63,1
+4,77,R,Rápido,63,63,0
+4,77,N,Normal,72,72,0
+4,77,L,Lento,85,85,0
+4,77,ML,Muy lento,64,63,1
+5,77,R,Rápido,63,63,0
+5,77,N,Normal,72,72,0
+5,77,L,Lento,85,85,0
+5,77,ML,Muy lento,64,63,1
+3,78,R,Rápido,68,68,0
+3,78,N,Normal,59,59,0
+3,78,L,Lento,71,71,0
+3,78,ML,Muy lento,53,53,0
+4,78,R,Rápido,68,68,0
+4,78,N,Normal,59,59,0
+4,78,L,Lento,71,71,0
+4,78,ML,Muy lento,53,53,0
+5,78,R,Rápido,68,68,0
+5,78,N,Normal,59,59,0
+5,78,L,Lento,71,71,0
+5,78,ML,Muy lento,53,53,0
+3,79,R,Rápido,64,64,0
+3,79,N,Normal,48,48,0
+3,79,L,Lento,63,63,0
+3,79,ML,Muy lento,79,79,0
+4,79,R,Rápido,64,64,0
+4,79,N,Normal,48,48,0
+4,79,L,Lento,63,63,0
+4,79,ML,Muy lento,79,79,0
+5,79,R,Rápido,64,64,0
+5,79,N,Normal,48,48,0
+5,79,L,Lento,63,63,0
+5,79,ML,Muy lento,79,79,0
+3,80,R,Rápido,71,71,0
+3,80,N,Normal,57,56,1
+3,80,L,Lento,85,85,0
+3,80,ML,Muy lento,76,76,0
+4,80,R,Rápido,71,71,0
+4,80,N,Normal,57,56,1
+4,80,L,Lento,85,85,0
+4,80,ML,Muy lento,76,76,0
+5,80,R,Rápido,71,71,0
+5,80,N,Normal,57,56,1
+5,80,L,Lento,85,85,0
+5,80,ML,Muy lento,76,76,0
+3,81,R,Rápido,75,75,0
+3,81,N,Normal,58,58,0
+3,81,L,Lento,75,75,0
+3,81,ML,Muy lento,65,65,0
+4,81,R,Rápido,75,75,0
+4,81,N,Normal,58,58,0
+4,81,L,Lento,75,75,0
+4,81,ML,Muy lento,65,65,0
+5,81,R,Rápido,75,75,0
+5,81,N,Normal,58,58,0
+5,81,L,Lento,75,75,0
+5,81,ML,Muy lento,65,65,0
+3,82,R,Rápido,85,84,1
+3,82,N,Normal,61,60,1
+3,82,L,Lento,79,79,0
+3,82,ML,Muy lento,80,79,1
+4,82,R,Rápido,85,84,1
+4,82,N,Normal,61,60,1
+4,82,L,Lento,79,79,0
+4,82,ML,Muy lento,80,79,1
+5,82,R,Rápido,85,85,0
+5,82,N,Normal,61,60,1
+5,82,L,Lento,79,79,0
+5,82,ML,Muy lento,80,80,0
+3,83,R,Rápido,84,84,0
+3,83,N,Normal,54,54,0
+3,83,L,Lento,68,68,0
+3,83,ML,Muy lento,76,76,0
+4,83,R,Rápido,84,84,0
+4,83,N,Normal,54,54,0
+4,83,L,Lento,68,68,0
+4,83,ML,Muy lento,76,76,0
+5,83,R,Rápido,84,84,0
+5,83,N,Normal,54,54,0
+5,83,L,Lento,68,68,0
+5,83,ML,Muy lento,76,76,0
+3,84,R,Rápido,72,72,0
+3,84,N,Normal,54,54,0
+3,84,L,Lento,63,63,0
+3,84,ML,Muy lento,69,69,0
+4,84,R,Rápido,72,72,0
+4,84,N,Normal,54,54,0
+4,84,L,Lento,63,63,0
+4,84,ML,Muy lento,69,69,0
+5,84,R,Rápido,72,72,0
+5,84,N,Normal,54,54,0
+5,84,L,Lento,63,63,0
+5,84,ML,Muy lento,69,69,0
+3,85,R,Rápido,68,67,1
+3,85,N,Normal,53,53,0
+3,85,L,Lento,65,65,0
+3,85,ML,Muy lento,78,77,1
+4,85,R,Rápido,68,67,1
+4,85,N,Normal,53,53,0
+4,85,L,Lento,65,65,0
+4,85,ML,Muy lento,78,77,1
+5,85,R,Rápido,68,67,1
+5,85,N,Normal,53,52,1
+5,85,L,Lento,65,65,0
+5,85,ML,Muy lento,78,77,1
+3,86,R,Rápido,78,78,0
+3,86,N,Normal,59,59,0
+3,86,L,Lento,74,74,0
+3,86,ML,Muy lento,88,88,0
+4,86,R,Rápido,78,78,0
+4,86,N,Normal,59,59,0
+4,86,L,Lento,74,74,0
+4,86,ML,Muy lento,88,88,0
+5,86,R,Rápido,78,78,0
+5,86,N,Normal,59,59,0
+5,86,L,Lento,74,74,0
+5,86,ML,Muy lento,88,88,0
+3,87,R,Rápido,65,65,0
+3,87,N,Normal,43,43,0
+3,87,L,Lento,75,75,0
+3,87,ML,Muy lento,69,69,0
+4,87,R,Rápido,65,65,0
+4,87,N,Normal,43,43,0
+4,87,L,Lento,75,75,0
+4,87,ML,Muy lento,69,69,0
+5,87,R,Rápido,65,65,0
+5,87,N,Normal,43,43,0
+5,87,L,Lento,75,75,0
+5,87,ML,Muy lento,69,69,0
+3,88,R,Rápido,59,59,0
+3,88,N,Normal,55,55,0
+3,88,L,Lento,80,80,0
+3,88,ML,Muy lento,75,75,0
+4,88,R,Rápido,59,59,0
+4,88,N,Normal,55,55,0
+4,88,L,Lento,80,80,0
+4,88,ML,Muy lento,75,75,0
+5,88,R,Rápido,59,59,0
+5,88,N,Normal,55,55,0
+5,88,L,Lento,80,80,0
+5,88,ML,Muy lento,75,75,0
+3,89,R,Rápido,63,63,0
+3,89,N,Normal,57,56,1
+3,89,L,Lento,90,90,0
+3,89,ML,Muy lento,72,71,1
+4,89,R,Rápido,63,63,0
+4,89,N,Normal,57,56,1
+4,89,L,Lento,90,90,0
+4,89,ML,Muy lento,72,72,0
+5,89,R,Rápido,63,63,0
+5,89,N,Normal,57,57,0
+5,89,L,Lento,90,90,0
+5,89,ML,Muy lento,72,72,0
+3,90,R,Rápido,63,63,0
+3,90,N,Normal,55,55,0
+3,90,L,Lento,67,67,0
+3,90,ML,Muy lento,66,66,0
+4,90,R,Rápido,63,63,0
+4,90,N,Normal,55,55,0
+4,90,L,Lento,67,67,0
+4,90,ML,Muy lento,66,66,0
+5,90,R,Rápido,63,63,0
+5,90,N,Normal,55,55,0
+5,90,L,Lento,67,67,0
+5,90,ML,Muy lento,66,66,0
+3,91,R,Rápido,62,62,0
+3,91,N,Normal,43,43,0
+3,91,L,Lento,58,58,0
+3,91,ML,Muy lento,75,75,0
+4,91,R,Rápido,62,62,0
+4,91,N,Normal,43,43,0
+4,91,L,Lento,58,58,0
+4,91,ML,Muy lento,75,75,0
+5,91,R,Rápido,62,62,0
+5,91,N,Normal,43,43,0
+5,91,L,Lento,58,58,0
+5,91,ML,Muy lento,75,75,0
+3,92,R,Rápido,68,67,1
+3,92,N,Normal,53,52,1
+3,92,L,Lento,58,58,0
+3,92,ML,Muy lento,71,70,1
+4,92,R,Rápido,68,67,1
+4,92,N,Normal,53,52,1
+4,92,L,Lento,58,58,0
+4,92,ML,Muy lento,71,70,1
+5,92,R,Rápido,68,67,1
+5,92,N,Normal,53,52,1
+5,92,L,Lento,58,58,0
+5,92,ML,Muy lento,71,70,1
+3,93,R,Rápido,61,61,0
+3,93,N,Normal,49,48,1
+3,93,L,Lento,64,64,0
+3,93,ML,Muy lento,75,73,2
+4,93,R,Rápido,61,61,0
+4,93,N,Normal,49,48,1
+4,93,L,Lento,64,64,0
+4,93,ML,Muy lento,75,73,2
+5,93,R,Rápido,61,61,0
+5,93,N,Normal,49,48,1
+5,93,L,Lento,64,64,0
+5,93,ML,Muy lento,75,73,2
+3,94,R,Rápido,74,74,0
+3,94,N,Normal,42,42,0
+3,94,L,Lento,65,65,0
+3,94,ML,Muy lento,71,71,0
+4,94,R,Rápido,74,74,0
+4,94,N,Normal,42,42,0
+4,94,L,Lento,65,65,0
+4,94,ML,Muy lento,71,71,0
+5,94,R,Rápido,74,74,0
+5,94,N,Normal,42,42,0
+5,94,L,Lento,65,65,0
+5,94,ML,Muy lento,71,71,0
+3,95,R,Rápido,54,53,1
+3,95,N,Normal,62,62,0
+3,95,L,Lento,72,71,1
+3,95,ML,Muy lento,78,78,0
+4,95,R,Rápido,54,53,1
+4,95,N,Normal,62,62,0
+4,95,L,Lento,72,71,1
+4,95,ML,Muy lento,78,78,0
+5,95,R,Rápido,54,53,1
+5,95,N,Normal,62,62,0
+5,95,L,Lento,72,71,1
+5,95,ML,Muy lento,78,78,0
+3,96,R,Rápido,73,73,0
+3,96,N,Normal,56,55,1
+3,96,L,Lento,69,68,1
+3,96,ML,Muy lento,67,67,0
+4,96,R,Rápido,73,73,0
+4,96,N,Normal,56,55,1
+4,96,L,Lento,69,68,1
+4,96,ML,Muy lento,67,67,0
+5,96,R,Rápido,73,73,0
+5,96,N,Normal,56,55,1
+5,96,L,Lento,69,68,1
+5,96,ML,Muy lento,67,67,0
+3,97,R,Rápido,54,54,0
+3,97,N,Normal,62,62,0
+3,97,L,Lento,68,68,0
+3,97,ML,Muy lento,80,79,1
+4,97,R,Rápido,54,54,0
+4,97,N,Normal,62,62,0
+4,97,L,Lento,68,68,0
+4,97,ML,Muy lento,80,79,1
+5,97,R,Rápido,54,54,0
+5,97,N,Normal,62,62,0
+5,97,L,Lento,68,68,0
+5,97,ML,Muy lento,80,79,1
+3,98,R,Rápido,80,80,0
+3,98,N,Normal,56,55,1
+3,98,L,Lento,60,60,0
+3,98,ML,Muy lento,73,72,1
+4,98,R,Rápido,80,80,0
+4,98,N,Normal,56,55,1
+4,98,L,Lento,60,60,0
+4,98,ML,Muy lento,73,72,1
+5,98,R,Rápido,80,80,0
+5,98,N,Normal,56,55,1
+5,98,L,Lento,60,60,0
+5,98,ML,Muy lento,73,72,1
+3,99,R,Rápido,89,89,0
+3,99,N,Normal,67,67,0
+3,99,L,Lento,73,73,0
+3,99,ML,Muy lento,77,76,1
+4,99,R,Rápido,89,89,0
+4,99,N,Normal,67,67,0
+4,99,L,Lento,73,73,0
+4,99,ML,Muy lento,77,76,1
+5,99,R,Rápido,89,89,0
+5,99,N,Normal,67,67,0
+5,99,L,Lento,73,73,0
+5,99,ML,Muy lento,77,76,1
+3,100,R,Rápido,76,76,0
+3,100,N,Normal,60,60,0
+3,100,L,Lento,54,54,0
+3,100,ML,Muy lento,81,81,0
+4,100,R,Rápido,76,76,0
+4,100,N,Normal,60,60,0
+4,100,L,Lento,54,54,0
+4,100,ML,Muy lento,81,81,0
+5,100,R,Rápido,76,76,0
+5,100,N,Normal,60,60,0
+5,100,L,Lento,54,54,0
+5,100,ML,Muy lento,81,81,0
+3,101,R,Rápido,68,68,0
+3,101,N,Normal,46,46,0
+3,101,L,Lento,72,72,0
+3,101,ML,Muy lento,59,59,0
+4,101,R,Rápido,68,68,0
+4,101,N,Normal,46,46,0
+4,101,L,Lento,72,72,0
+4,101,ML,Muy lento,59,59,0
+5,101,R,Rápido,68,68,0
+5,101,N,Normal,46,46,0
+5,101,L,Lento,72,72,0
+5,101,ML,Muy lento,59,59,0
+3,102,R,Rápido,71,71,0
+3,102,N,Normal,46,46,0
+3,102,L,Lento,72,72,0
+3,102,ML,Muy lento,73,73,0
+4,102,R,Rápido,71,71,0
+4,102,N,Normal,46,46,0
+4,102,L,Lento,72,72,0
+4,102,ML,Muy lento,73,73,0
+5,102,R,Rápido,71,71,0
+5,102,N,Normal,46,46,0
+5,102,L,Lento,72,72,0
+5,102,ML,Muy lento,73,73,0
+3,103,R,Rápido,70,70,0
+3,103,N,Normal,51,51,0
+3,103,L,Lento,66,66,0
+3,103,ML,Muy lento,69,69,0
+4,103,R,Rápido,70,70,0
+4,103,N,Normal,51,51,0
+4,103,L,Lento,66,66,0
+4,103,ML,Muy lento,69,69,0
+5,103,R,Rápido,70,70,0
+5,103,N,Normal,51,51,0
+5,103,L,Lento,66,66,0
+5,103,ML,Muy lento,69,69,0
+3,104,R,Rápido,70,70,0
+3,104,N,Normal,68,68,0
+3,104,L,Lento,74,73,1
+3,104,ML,Muy lento,65,65,0
+4,104,R,Rápido,70,70,0
+4,104,N,Normal,68,68,0
+4,104,L,Lento,74,73,1
+4,104,ML,Muy lento,65,65,0
+5,104,R,Rápido,70,70,0
+5,104,N,Normal,68,68,0
+5,104,L,Lento,74,73,1
+5,104,ML,Muy lento,65,65,0
+3,105,R,Rápido,55,54,1
+3,105,N,Normal,41,41,0
+3,105,L,Lento,59,57,2
+3,105,ML,Muy lento,77,77,0
+4,105,R,Rápido,55,54,1
+4,105,N,Normal,41,41,0
+4,105,L,Lento,59,57,2
+4,105,ML,Muy lento,77,77,0
+5,105,R,Rápido,55,54,1
+5,105,N,Normal,41,41,0
+5,105,L,Lento,59,57,2
+5,105,ML,Muy lento,77,77,0
+3,106,R,Rápido,59,59,0
+3,106,N,Normal,48,48,0
+3,106,L,Lento,65,65,0
+3,106,ML,Muy lento,87,87,0
+4,106,R,Rápido,59,59,0
+4,106,N,Normal,48,48,0
+4,106,L,Lento,65,65,0
+4,106,ML,Muy lento,87,87,0
+5,106,R,Rápido,59,59,0
+5,106,N,Normal,48,48,0
+5,106,L,Lento,65,65,0
+5,106,ML,Muy lento,87,87,0
+3,107,R,Rápido,60,60,0
+3,107,N,Normal,38,38,0
+3,107,L,Lento,84,83,1
+3,107,ML,Muy lento,80,79,1
+4,107,R,Rápido,60,60,0
+4,107,N,Normal,38,38,0
+4,107,L,Lento,84,83,1
+4,107,ML,Muy lento,80,79,1
+5,107,R,Rápido,60,60,0
+5,107,N,Normal,38,38,0
+5,107,L,Lento,84,83,1
+5,107,ML,Muy lento,80,79,1
+3,108,R,Rápido,76,76,0
+3,108,N,Normal,53,53,0
+3,108,L,Lento,74,74,0
+3,108,ML,Muy lento,79,79,0
+4,108,R,Rápido,76,76,0
+4,108,N,Normal,53,53,0
+4,108,L,Lento,74,74,0
+4,108,ML,Muy lento,79,79,0
+5,108,R,Rápido,76,76,0
+5,108,N,Normal,53,53,0
+5,108,L,Lento,74,74,0
+5,108,ML,Muy lento,79,79,0
+3,109,R,Rápido,60,60,0
+3,109,N,Normal,50,50,0
+3,109,L,Lento,64,64,0
+3,109,ML,Muy lento,78,78,0
+4,109,R,Rápido,60,60,0
+4,109,N,Normal,50,50,0
+4,109,L,Lento,64,64,0
+4,109,ML,Muy lento,78,78,0
+5,109,R,Rápido,60,60,0
+5,109,N,Normal,50,50,0
+5,109,L,Lento,64,64,0
+5,109,ML,Muy lento,78,78,0
+3,110,R,Rápido,79,79,0
+3,110,N,Normal,62,62,0
+3,110,L,Lento,66,66,0
+3,110,ML,Muy lento,77,77,0
+4,110,R,Rápido,79,79,0
+4,110,N,Normal,62,62,0
+4,110,L,Lento,66,66,0
+4,110,ML,Muy lento,77,77,0
+5,110,R,Rápido,79,79,0
+5,110,N,Normal,62,62,0
+5,110,L,Lento,66,66,0
+5,110,ML,Muy lento,77,77,0
+3,111,R,Rápido,74,74,0
+3,111,N,Normal,53,53,0
+3,111,L,Lento,66,66,0
+3,111,ML,Muy lento,77,77,0
+4,111,R,Rápido,74,74,0
+4,111,N,Normal,53,53,0
+4,111,L,Lento,66,66,0
+4,111,ML,Muy lento,77,77,0
+5,111,R,Rápido,74,74,0
+5,111,N,Normal,53,53,0
+5,111,L,Lento,66,66,0
+5,111,ML,Muy lento,77,77,0
+3,112,R,Rápido,59,59,0
+3,112,N,Normal,51,51,0
+3,112,L,Lento,81,81,0
+3,112,ML,Muy lento,65,64,1
+4,112,R,Rápido,59,59,0
+4,112,N,Normal,51,51,0
+4,112,L,Lento,81,81,0
+4,112,ML,Muy lento,65,64,1
+5,112,R,Rápido,59,59,0
+5,112,N,Normal,51,51,0
+5,112,L,Lento,81,81,0
+5,112,ML,Muy lento,65,64,1

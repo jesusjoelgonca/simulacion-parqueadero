@@ -1,0 +1,18 @@
+{
+  "replicas_para_estado_estable": 112,
+  "max_replicas_evaluadas": 120,
+  "calentamiento_minutos": 200.0,
+  "horizonte_minutos": 1440.0,
+  "tasa_llegada_global_por_minuto": 0.2442857142857143,
+  "servicio_medio_global_minutos": 3.6000000000000005,
+  "carga_ofrecida_erlang": 0.8794285714285716,
+  "utilizacion_teorica_por_caja_3": 0.2931428571428572,
+  "precision_relativa_espera_3_cajeros": 0.06227272190672095,
+  "verificacion_little": {
+    "lambda_por_minuto": 0.2442857142857143,
+    "espera_media_minutos": 1.4484197214444252,
+    "tiempo_sistema_minutos": 4.9733640570387845
+  },
+  "escenario_recomendado": 5,
+  "criterio_aceptacion": "Espera media en cola menor o igual a 2 minutos, p95 menor o igual a 6 minutos y utilización máxima menor o igual al 85 %."
+}
